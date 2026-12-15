@@ -1,4 +1,4 @@
-# Beak CSS 🐦
+# <img src="favicon.svg" alt="" width="32"> Beak CSS
 
 A **classless-only** fork of [Pico CSS](https://picocss.com) (v2.1.1).
 
